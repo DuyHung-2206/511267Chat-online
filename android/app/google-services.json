@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "622927176973",
+    "project_id": "chat-online-9da63",
+    "storage_bucket": "chat-online-9da63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622927176973:android:631f06a3bf9b8ceac37c44",
+        "android_client_info": {
+          "package_name": "com.example.chatOnline"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "622927176973-vg87avap4lgvn8mj1va3hnn9td2temgq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxSY5DoQe1m4n31AtXCnI-24DcdeoyMEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "622927176973-vg87avap4lgvn8mj1va3hnn9td2temgq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
